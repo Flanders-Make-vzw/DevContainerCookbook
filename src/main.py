@@ -6,7 +6,7 @@ app = Flask(__name__)
 
 @app.route("/")
 def hello_world():
-    return "Hello, World!"
+    return "Hello, Flanders Make! Welcome to the 2025 Scientific Conference!"
 
 
 if __name__ == "__main__":
