@@ -1,0 +1,5 @@
+# specify lineendings
+* text=auto
+*.sh text eol=lf
+*.bat text eol=crlf
+*.txt text eol=lf

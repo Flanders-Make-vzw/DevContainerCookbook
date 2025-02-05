@@ -25,13 +25,15 @@ Installing extensions in your dev container.
 ## Dev Containers in other repositories:
 
 * [Infraflex Robot Executor](https://github.com/Flanders-Make-vzw/infraflex_executor_robot): 
+   * Refer to template instead
    * A C++ repository
    * Uses a docker-compose file pulling a pre-made image with build-dependencies. 
    * Install many extensions in the dev container
    * Uses a postCreateCommand executing a shell script in the container
    * Uses a postStartCommand to source ROS configuration in the terminal
    * Contains a github action workflow to build multi-platform docker images (AMD/ARM)
-   * Contains a github action workflow to build the doxygent documentation
+   * Contains a github action workflow to build the doxygen documentation
+   * Publishes the doxygen documentation to Github Pages
 * [Heal Service Discovery](https://github.com/Flanders-Make-vzw/heal-service-discovery):
    * A Python repository
    * Uses a python devcontainer built from a default dev container configuration
@@ -51,6 +53,9 @@ Installing extensions in your dev container.
       * The action pipeline then has all required depdencies to create a build-dependencies image
     * The DevContainer uses a docker-compose file which references the build-dependencies image build by the Github Action Pipeline
     * The docker-compose file contains some specific configuration to enable connecting a debugger to the container.
+
+>> Use Heal Common Library instead of Infraflex Control System
+
 
 ## Gotcha's & Possible Errors
 
