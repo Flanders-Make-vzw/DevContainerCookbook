@@ -12,20 +12,24 @@ The following image describes the process of adding your first dev container to 
 
 Note that using the option: `F1 > Create New Dev Container` provides more options of using standard images.
 
-
-
-
 Adding extra features:
 https://containers.dev/features
 
-Installing extensions in your dev container.
+## Windows set-up in Flanders Make
 
+There's a couple of ways in which you can run dev-containers. You can run your docker in WSL on windows. You could also use Docker Desktop, and then use WSL as a backend, or use docker itself as the backend for running the containers.
 
+The following set-up has worked for me and was not difficult to set up:
+* Install the WSL (v2) Ubuntu on from the windows store
+* Install Docker Desktop
+* Configure Docker Desktop to use WSL as engine 
+* Install the Dev Containers extension in your IDE if required (e.g. in VSCode)
+
+![Docker Desktop Configuration - WSL as Engine](images/docker-settings-wsl-intergration.png)
 
 ## Dev Containers in other repositories:
 
-* [Infraflex Robot Executor](https://github.com/Flanders-Make-vzw/infraflex_executor_robot): 
-   * Refer to template instead
+* [Heal Executor Template](https://github.com/Flanders-Make-vzw/heal_executor_template)
    * A C++ repository
    * Uses a docker-compose file pulling a pre-made image with build-dependencies. 
    * Install many extensions in the dev container
@@ -53,8 +57,6 @@ Installing extensions in your dev container.
       * The action pipeline then has all required depdencies to create a build-dependencies image
     * The DevContainer uses a docker-compose file which references the build-dependencies image build by the Github Action Pipeline
     * The docker-compose file contains some specific configuration to enable connecting a debugger to the container.
-
->> Use Heal Common Library instead of Infraflex Control System
 
 
 ## Gotcha's & Possible Errors
